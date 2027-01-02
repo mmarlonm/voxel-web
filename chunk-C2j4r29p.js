@@ -1,0 +1,1 @@
+import{Rt as by,lt as S,rn as ie,un as m}from"./main-7WVSZTQT.js";function w(t){t||(t=m(ie));let i=new S(e=>{if(t.destroyed){e.next();return}return t.onDestroy(e.next.bind(e))});return e=>e.pipe(by(i))}export{w as t};

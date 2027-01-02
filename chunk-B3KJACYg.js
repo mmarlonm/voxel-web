@@ -1,0 +1,1 @@
+function l(t,e){let n=(t??``).replace(/\D/g,``);return n.length<10||n.length>15?null:`https://wa.me/${n.length===10?`52`+n:n}?text=${encodeURIComponent(e)}`}export{l as t};

@@ -1,0 +1,1 @@
+var a=(e,t)=>new Date(e.getFullYear(),e.getMonth(),e.getDate()+t);var n=e=>a(e,-((e.getDay()+6)%7));export{n,a as t};

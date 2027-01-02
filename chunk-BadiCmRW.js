@@ -1,0 +1,1 @@
+function i(n,t){let e=window.open(``,`_blank`);n.subscribe({next:o=>{let r=URL.createObjectURL(o);e?e.location.href=r:location.assign(r),setTimeout(()=>URL.revokeObjectURL(r),6e4)},error:o=>{e?.close(),t(o)}})}export{i as t};

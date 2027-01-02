@@ -1,0 +1,1 @@
+var o=e=>e.normalize(`NFD`).replace(/[\u0300-\u036f]/g,``).toLowerCase();export{o as t};

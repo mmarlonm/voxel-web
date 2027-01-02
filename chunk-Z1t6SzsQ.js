@@ -1,0 +1,1 @@
+var r=(e,o)=>e.replace(/\{(\d)\}/g,(n,t)=>String(o[t]??``));var p=(e,...o)=>r(e,o);export{r as n,p as t};
